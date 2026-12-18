@@ -1,0 +1,14 @@
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+    int height, width, area;
+    clrscr();
+    height = 8;
+    width = 5;
+    area = height * width;
+    printf("\n height = %d", height);
+    printf("\n width = %d", width);
+    printf("\n area = %d", area);
+    getch();
+}
