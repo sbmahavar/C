@@ -1,0 +1,14 @@
+// Write a C program to print odd number by using for loop.
+#include <stdio.h>
+#include <conio.h>
+
+void main()
+{
+    int i;
+    clrscr();
+    for (i = 1; i <= 20; i = i + 2)
+    {
+        printf("%d\n", i);
+    }
+    getch();
+}
